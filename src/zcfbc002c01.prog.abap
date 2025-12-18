@@ -1,0 +1,57 @@
+*&---------------------------------------------------------------------*
+*& Include          ZFBC3020C01
+*&---------------------------------------------------------------------*
+*&---------------------------------------------------------------------*
+*& DEFINITION lcl_ca_grid_tool
+*&---------------------------------------------------------------------*
+CLASS lcl_ca_grid_tool DEFINITION INHERITING FROM zcl_ca_grid_tool.
+  PROTECTED SECTION.
+    METHODS on_set_layout                REDEFINITION.
+    METHODS on_set_header_item           REDEFINITION.
+    METHODS on_set_fcat                  REDEFINITION.
+    METHODS on_exclude_std_toolbar       REDEFINITION.
+    METHODS on_evt_user_command          REDEFINITION.
+    METHODS on_evt_toolbar               REDEFINITION.
+    METHODS on_evt_double_click          REDEFINITION.
+    METHODS on_evt_alv_button_click      REDEFINITION.
+ENDCLASS.
+*&---------------------------------------------------------------------*
+*& IMPLEMENTATION lcl_ca_grid_tool
+*&---------------------------------------------------------------------*
+CLASS lcl_ca_grid_tool IMPLEMENTATION.
+  METHOD on_evt_alv_button_click.
+*    PERFORM ON_EVT_ALV_BUTTON_CLICK USING EV_NAME
+*                                          ES_COL_ID
+*                                          ES_ROW_NO.
+  ENDMETHOD.
+  METHOD on_evt_double_click.
+    PERFORM on_evt_double_click USING e_row
+                                      e_column
+                                      es_row_no.
+  ENDMETHOD.
+  METHOD on_evt_toolbar.
+    PERFORM on_evt_toolbar USING e_object
+                                 e_interactive.
+  ENDMETHOD.
+  METHOD on_evt_user_command.
+    PERFORM on_evt_user_command USING e_ucomm
+                                      rv_skip.
+  ENDMETHOD.
+  METHOD on_exclude_std_toolbar.
+*    PERFORM ON_EXCLUDE_STD_TOOLBAR USING IV_NAME
+*                                         CT_EXCLUD_TOOLBAR.
+  ENDMETHOD.
+  METHOD on_set_fcat.
+    PERFORM on_set_fcat USING ct_fcat.
+  ENDMETHOD.
+  METHOD on_set_header_item.
+    PERFORM on_set_header_item USING ev_col1_ratio
+                                     ev_col2_ratio
+                                     ev_col3_ratio
+                                     ev_exclud_info
+                                     ct_header.
+  ENDMETHOD.
+  METHOD on_set_layout.
+    PERFORM on_set_layout USING cs_layo.
+  ENDMETHOD.
+ENDCLASS.

@@ -1,0 +1,30 @@
+*&---------------------------------------------------------------------*
+*& Include          ZFBC2010S01
+*&---------------------------------------------------------------------*
+SELECTION-SCREEN BEGIN OF BLOCK b01 WITH FRAME TITLE TEXT-b01.
+  PARAMETERS: pa_bukrs     TYPE bukrs MEMORY ID buk MATCHCODE OBJECT c_t001 OBLIGATORY.
+  PARAMETERS: pa_date      TYPE zCfbt2020-tran_date OBLIGATORY.
+  SELECT-OPTIONS: so_cnt   FOR zCfbt2020-tran_cnt MODIF ID exp.
+  SELECT-OPTIONS: so_zlsch FOR bsik-zlsch.
+  PARAMETERS: p_bdcmd      TYPE ctu_mode DEFAULT 'N' MODIF ID exp.
+  PARAMETERS: p_auto       NO-DISPLAY. "AS CHECKBOX.    "자동 전표 처리
+SELECTION-SCREEN END OF BLOCK b01.
+
+SELECTION-SCREEN BEGIN OF BLOCK b02 WITH FRAME TITLE TEXT-b02.
+  SELECTION-SCREEN BEGIN OF LINE.
+    PARAMETERS: rb_tra RADIOBUTTON GROUP gr1 DEFAULT 'X' USER-COMMAND rd1.
+    SELECTION-SCREEN COMMENT 05(15) TEXT-r01 FOR FIELD rb_tra.
+    PARAMETERS: rb_dis RADIOBUTTON GROUP gr1 MODIF ID md2.
+    SELECTION-SCREEN COMMENT 25(15) TEXT-r02 FOR FIELD rb_dis.
+  SELECTION-SCREEN END OF LINE.
+SELECTION-SCREEN END OF BLOCK b02.
+
+*AT SELECTION-SCREEN.
+*  PERFORM screen_event USING sy-ucomm.
+*
+*AT SELECTION-SCREEN ON pa_bukrs.
+*
+*AT SELECTION-SCREEN ON VALUE-REQUEST FOR pa_bukrs.
+*
+AT SELECTION-SCREEN OUTPUT.
+  PERFORM modify_screen.

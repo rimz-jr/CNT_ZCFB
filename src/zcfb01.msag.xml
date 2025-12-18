@@ -1,0 +1,269 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZCFB01</ARBGB>
+    <MASTERLANG>3</MASTERLANG>
+    <STEXT>[FB]  FB Messsage Class</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>&amp;1&amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>조건에 맞는 데이터가 존재하지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>&amp;건을 조회하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>삭제하시겠습니까?</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>펌뱅킹 원화이체 자동 전표 처리 결과(총: &amp;1 건, 성공: &amp;2 건, 실패: &amp;3 건)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>펌뱅킹 은행계좌 정보 관리(T.code: ZCFBC001)가 필요합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>입금,출금 항목이 선택되지 않았습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>라인을 선택하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>필수 값이 누락되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>선택된 항목이 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>한 건의 데이터만 선택이 가능합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>이체하시겠습니까?</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>전표가 존재하지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>변경사항이 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>변경된 데이터가 있습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>저장하시겠습니까?</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>저장하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>총 &amp;건의 이체내역 전송이 완료되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>총 &amp;건의 예약이체 전송이 완료되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>선택된 항목 중 전표번호가 생성된 항목이 포함되어 있습니다</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>052</MSGNR>
+     <TEXT>선택된 항목 중 전표를 생성할 수 없는 항목이 포함되어 있습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <MSGNR>072</MSGNR>
+     <TEXT>역분개전표 처리 성공(&amp;)</TEXT>
+    </T100>
+   </T100>
+   <I18N_LANGS>
+    <LANGU>E</LANGU>
+   </I18N_LANGS>
+   <T100T>
+    <T100T>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZCFB01</ARBGB>
+     <STEXT>[FB] FB Messsage Class</STEXT>
+    </T100T>
+   </T100T>
+   <T100_TEXTS>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>&amp;1&amp;2</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>There is no data that matches the conditions.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>&amp; has been searched.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>Are you sure you want to delete it?</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>You need to manage your bank account information (T.code: ZCFBC001).</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>No deposit or withdrawal items have been selected.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>Please select a line.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>required value is missing.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>No items selected.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Only one data item can be selected.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Would you like to transfer money?</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>The voucher does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>There are no changes.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>There is changed data.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>Would you like to save it?</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>It has been saved.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>031</MSGNR>
+     <TEXT>The total &amp; transfer details have been completed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>032</MSGNR>
+     <TEXT>Total &amp; reservation transfers have been completed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>052</MSGNR>
+     <TEXT>The selected items contain items for which vouchers cannot be created.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>072</MSGNR>
+     <TEXT>Successful processing of reversed invoice (&amp;)</TEXT>
+    </item>
+   </T100_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

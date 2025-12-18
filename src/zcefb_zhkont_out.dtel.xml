@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZCEFB_ZHKONT_OUT</ROLLNAME>
+    <DDLANGUAGE>3</DDLANGUAGE>
+    <DOMNAME>SAKNR</DOMNAME>
+    <HEADLEN>55</HEADLEN>
+    <SCRLEN1>05</SCRLEN1>
+    <SCRLEN2>05</SCRLEN2>
+    <SCRLEN3>10</SCRLEN3>
+    <DDTEXT>[FB] 출금가계정</DDTEXT>
+    <REPTEXT>출금가계정</REPTEXT>
+    <SCRTEXT_S>출금가계정</SCRTEXT_S>
+    <SCRTEXT_M>출금가계정</SCRTEXT_M>
+    <SCRTEXT_L>출금가계정</SCRTEXT_L>
+    <DTELMASTER>3</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>E</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DDTEXT>[FB] Withdrawal Account</DDTEXT>
+     <REPTEXT>Withdrawal account</REPTEXT>
+     <SCRTEXT_S>OutCl</SCRTEXT_S>
+     <SCRTEXT_M>OutCl</SCRTEXT_M>
+     <SCRTEXT_L>OutClr</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

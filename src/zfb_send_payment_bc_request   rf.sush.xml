@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SUSH" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <HEAD>
+    <NAME>ZFB_SEND_PAYMENT_BC_REQUEST</NAME>
+    <TYPE>RF</TYPE>
+    <DISPLAY_NAME>ZFB_SEND_PAYMENT_BC_REQUEST</DISPLAY_NAME>
+    <STEXT>[FB] 원화이체 내역 전송 (FirmBanking &lt;- SAP)</STEXT>
+   </HEAD>
+   <USOBX>
+    <USOBX>
+     <NAME>ZFB_SEND_PAYMENT_BC_REQUEST</NAME>
+     <TYPE>RF</TYPE>
+     <OBJECT>S_RFC</OBJECT>
+     <OKFLAG>X</OKFLAG>
+    </USOBX>
+   </USOBX>
+   <USOBX_EXT>
+    <item>
+     <OBJECT>S_RFC</OBJECT>
+     <TTEXT>RFC 접근에 대한 권한점검</TTEXT>
+     <OCLSS>AAAB</OCLSS>
+     <OKFLAG>X</OKFLAG>
+     <PS_POSID>BC-MID-RFC</PS_POSID>
+     <CI_TEXT>점검</CI_TEXT>
+     <CH_TEXT>점검</CH_TEXT>
+     <PR_TEXT>아니오</PR_TEXT>
+     <EXCEP>3</EXCEP>
+     <EXCEP_TX>Okay</EXCEP_TX>
+     <EXCEP_ICON>@08@</EXCEP_ICON>
+    </item>
+   </USOBX_EXT>
+  </asx:values>
+ </asx:abap>
+</abapGit>
